@@ -1,0 +1,13 @@
+name: mine
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  firstjob:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: firstrun
+        run: echo "this is the first job i have created by my own"
